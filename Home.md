@@ -12,7 +12,7 @@ In order to run this project, first setup your React Native environment:
 Click the **Building Projects with Native Code** tab and choose your platform; follow the instructions there.  
 
 ## Running the Code
-Go to the project's root and run `yarn install`.  
+Go to the project's root and run `yarn install`, followed by `react-native link`.  
 For Android, run `react-native run-android` with an open emulator or an Android device connected to your computer.  
 For iOS, run `react-native run-ios` and the simulator should appear automatically.
 
